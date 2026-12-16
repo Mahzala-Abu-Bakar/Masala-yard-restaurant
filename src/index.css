@@ -1,0 +1,10 @@
+:root {
+  --gold: #F9AE34;
+  --text-white: #FAF7F0;
+  --bg: #823513;
+  --font: "Bebas Neue", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
