@@ -1,16 +1,20 @@
-# React + Vite
+# Masala Yard — Restaurant Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A responsive restaurant website for **Masala Yard** built with React, Vite, and custom CSS. Designed with warm terracotta and gold tones, mobile-first layouts, pure-CSS mobile navigation, and local SEO optimization.
 
-Currently, two official plugins are available:
+## Live Demo
+[View Live Website](https://github.io)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+- **Responsive Design:** Adapts cleanly across desktop, tablet, and mobile screens down to `320px`.
+- **Pure-CSS Mobile Navigation:** Accessible hamburger menu toggle built with HTML/CSS without extra JavaScript libraries.
+- **Menu & Dietary Highlights:** Showcases wood-fired tandoor specialties alongside dietary and allergen transparency cards.
+- **Gallery, Reviews & Location:** Features a responsive photo grid, guest testimonials, hours, and a reserve-a-table CTA section.
+- **SEO & Accessibility Ready:** Includes semantic HTML5 landmarks, Open Graph metadata, Schema.org Restaurant structured data, `robots.txt`, and high-contrast accessible typography.
 
-## React Compiler
+## Tech Stack
+- **React** (JSX components)
+- **Vite** (Build tool & dev server)
+- **CSS3** (Custom responsive grid, flexbox, and CSS variables)
+- **Font Awesome** & **Google Fonts** (`Bebas Neue`, `Oswald`, `Inter`)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
