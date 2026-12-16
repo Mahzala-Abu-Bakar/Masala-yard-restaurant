@@ -3,7 +3,7 @@
 A responsive restaurant website for **Masala Yard** built with React, Vite, and custom CSS. Designed with warm terracotta and gold tones, mobile-first layouts, pure-CSS mobile navigation, and local SEO optimization.
 
 ## Live Demo
-[View Live Website](https://github.io)
+[View Live Website]()
 
 ## Features
 - **Responsive Design:** Adapts cleanly across desktop, tablet, and mobile screens down to `320px`.
